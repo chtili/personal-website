@@ -1,9 +1,30 @@
 [
   {
-    "title": "Example Project",
-    "description": "Replace this with a real project. A short description of what it does and why you built it.",
-    "tags": ["JavaScript", "Hardware"],
-    "repo": "https://github.com/chtili",
+    "title": "Variable-Output DC Bench Power Supply",
+    "description": "Linear AC/DC power converter with variable-voltage output, including full schematic capture and PCB layout in KiCad. Diagnosed and resolved hardware issues across multiple design iterations to improve circuit performance.",
+    "tags": ["KiCad", "PCB Design", "Analog Circuits"],
+    "repo": "https://github.com/chtili/dc-power-supply",
+    "demo": ""
+  },
+  {
+    "title": "Discrete-Component Electrocardiogram (EKG) Circuit",
+    "description": "Designed and built an EKG circuit with discrete-component band-pass filtering and amplification stages, incorporating electrical safeguards.",
+    "tags": ["Analog Circuits", "Signal Processing"],
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "title": "8×8 LED Matrix Display with Snake Game",
+    "description": "Built an 8×8 LED matrix display driven via pin multiplexing. Programmed the Snake game in C++ to run on the custom display.",
+    "tags": ["C++", "Embedded", "Hardware"],
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "title": "Huffman Encoding Data Compression Algorithm",
+    "description": "Implemented the Huffman coding algorithm in C++ to perform lossless data compression.",
+    "tags": ["C++", "Algorithms"],
+    "repo": "",
     "demo": ""
   }
 ]

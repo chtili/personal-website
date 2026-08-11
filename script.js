@@ -1,7 +1,10 @@
-document.getElementById("year").textContent = new Date().getFullYear();
+const grid = document.getElementById("project-grid");
+
+if (grid) {
+  loadProjects();
+}
 
 async function loadProjects() {
-  const grid = document.getElementById("project-grid");
   try {
     const res = await fetch("projects.json");
     const projects = await res.json();
@@ -30,5 +33,3 @@ function renderCard(project) {
     </article>
   `;
 }
-
-loadProjects();
